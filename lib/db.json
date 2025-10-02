@@ -1,10 +1,10 @@
 {
   "movies": [
-    { "id": 1, "image": "assets/images/1.jpg", "title": "Inception", "price": 3.99, "description": "A thief who enters dreams..." },
-    { "id": 2, "image": "assets/images/2.jpg", "title": "Interstellar", "price": 4.99, "description": "Explorers travel through a wormhole..." },
-    { "id": 3, "image": "assets/images/3.jpg", "title": "Joker", "price": 2.99, "description": "A failed comedian spirals into madness..." },
-    { "id": 4, "image": "assets/images/4.jpg", "title": "Avengers", "price": 3.49, "description": "Earth's mightiest heroes unite..." },
-    { "id": 5, "image": "assets/images/5.jpg", "title": "Tenet", "price": 4.49, "description": "A secret agent manipulates time..." },
-    { "id": 6, "image": "assets/images/6.jpg", "title": "Batman", "price": 3.99, "description": "The dark knight faces Gotham's villains..." }
+    { "id": 1, "image": "assets/images/1.jpg", "title": "A good girl's guide to murder", "price": 3.99, "description": "A student investigates a murder case in her small town, uncovering dark secrets hidden by those around her." },
+    { "id": 2, "image": "assets/images/2.jpg", "title": "how to make millions before grandma dies", "price": 4.99, "description": "A young man reconnects with his family while caring for his terminally ill grandmother, chasing wealth and love along the way." },
+    { "id": 3, "image": "assets/images/3.jpg", "title": "if", "price": 2.99, "description": "A heartwarming tale about a girl who discovers she can see everyone’s imaginary friends — and helps them find purpose again." },
+    { "id": 4, "image": "assets/images/4.jpg", "title": "Amelie", "price": 3.49, "description": "A heartwarming tale about a girl who discovers she can see everyone’s imaginary friends — and helps them find purpose again." },
+    { "id": 5, "image": "assets/images/5.jpg", "title": "kill bill", "price": 4.49, "description": "A betrayed assassin, known as The Bride, seeks revenge on her former allies in a bloody path of vengeance." },
+    { "id": 6, "image": "assets/images/6.jpg", "title": "glass", "price": 3.99, "description": "Three men with extraordinary abilities confront each other in a psychological showdown orchestrated by a manipulative mastermind." }
   ]
 }
