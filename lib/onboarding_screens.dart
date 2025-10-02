@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
-import 'main.dart';
+import 'package:galleria_app/home_screen.dart';
+import 'auth_screen.dart';
+
 
 final List<Map<String, String>> onboardingData = [
   {
-    "title": "Welcome to Netflix",
+    "title": "Welcome to Bugflix",
     "description":
         "Stream movies, TV shows, and exclusive originals anytime, anywhere.",
-    "image": "assets/images/14.png",
+    "image": "assets/images/20.png",
   },
   {
     "title": "Discover Unlimited Content",
@@ -37,7 +39,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   void goToHome() {
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) => const MainScreen()),
+      MaterialPageRoute(builder: (context) => const HomeScreen()),
     );
   }
 

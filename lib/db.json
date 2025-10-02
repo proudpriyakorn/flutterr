@@ -1,0 +1,10 @@
+{
+  "movies": [
+    { "id": 1, "image": "assets/images/1.jpg", "title": "Inception", "price": 3.99, "description": "A thief who enters dreams..." },
+    { "id": 2, "image": "assets/images/2.jpg", "title": "Interstellar", "price": 4.99, "description": "Explorers travel through a wormhole..." },
+    { "id": 3, "image": "assets/images/3.jpg", "title": "Joker", "price": 2.99, "description": "A failed comedian spirals into madness..." },
+    { "id": 4, "image": "assets/images/4.jpg", "title": "Avengers", "price": 3.49, "description": "Earth's mightiest heroes unite..." },
+    { "id": 5, "image": "assets/images/5.jpg", "title": "Tenet", "price": 4.49, "description": "A secret agent manipulates time..." },
+    { "id": 6, "image": "assets/images/6.jpg", "title": "Batman", "price": 3.99, "description": "The dark knight faces Gotham's villains..." }
+  ]
+}

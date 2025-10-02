@@ -1,31 +1,45 @@
 import 'package:flutter/material.dart';
-import 'home_page.dart';
-import 'onboarding_screens.dart';
-import 'sign.dart';
+import 'package:flutter/services.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:galleria_app/home_screen.dart';
+import 'firebase_options.dart';
+import 'auth_screen.dart';
+import 'main_screen.dart';
 
-void main() {
-  runApp(const MyApp());
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+  runApp(const NetflixApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class NetflixApp extends StatelessWidget {
+  const NetflixApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: 'Snapchat Clone',
-      theme: ThemeData(
-        primarySwatch: Colors.yellow,
+    SystemChrome.setSystemUIOverlayStyle(
+      const SystemUiOverlayStyle(
+        statusBarColor: Colors.transparent,
+        statusBarIconBrightness: Brightness.light,
       ),
-      // Start at Auth first
-      home: const sign(),
-      // Define routes
-      routes: {
-        '/auth': (context) => const AuthScreen(),
-        '/home': (context) => const HomeScreen(),
-        '/onboarding': (context) => const OnboardingScreen(),
-      },
+    );
+
+    return MaterialApp(
+      title: 'Netflix',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        primarySwatch: Colors.red,
+        scaffoldBackgroundColor: Colors.black,
+        fontFamily: 'Helvetica',
+        textTheme: const TextTheme(
+          bodyLarge: TextStyle(color: Colors.white),
+          bodyMedium: TextStyle(color: Colors.white),
+        ),
+      ),
+      home: const MainScreen(), // ✅ starts with your auth flow
     );
   }
 }
+
